@@ -1,0 +1,149 @@
+{
+  "donors": [
+    {
+      "id": "1",
+      "userId": "local_user_1",
+      "name": "Ali Khan",
+      "bloodGroup": "O-",
+      "city": "Karachi",
+      "phone": "0301-1234567",
+      "cnic": "42101-1234567-1",
+      "isAvailable": true,
+      "lastDonated": "2024-01-15",
+      "medicalNotes": "No medical conditions"
+    },
+    {
+      "id": "2",
+      "userId": "local_user_2",
+      "name": "Sara Ahmed",
+      "bloodGroup": "A+",
+      "city": "Lahore",
+      "phone": "0302-2345678",
+      "cnic": "35201-2345678-2",
+      "isAvailable": true,
+      "lastDonated": "2024-02-10",
+      "medicalNotes": "Healthy"
+    },
+    {
+      "id": "3",
+      "userId": "local_user_3",
+      "name": "Usman Malik",
+      "bloodGroup": "B+",
+      "city": "Islamabad",
+      "phone": "0303-3456789",
+      "cnic": "61101-3456789-3",
+      "isAvailable": false,
+      "lastDonated": "2024-03-05",
+      "medicalNotes": "Recently donated, unavailable for 3 months"
+    },
+    {
+      "id": "4",
+      "userId": "local_user_4",
+      "name": "Fatima Zahra",
+      "bloodGroup": "AB+",
+      "city": "Karachi",
+      "phone": "0304-4567890",
+      "cnic": "42201-4567890-4",
+      "isAvailable": true,
+      "lastDonated": "2023-12-20",
+      "medicalNotes": "No issues"
+    },
+    {
+      "id": "5",
+      "userId": "local_user_5",
+      "name": "Hassan Raza",
+      "bloodGroup": "O+",
+      "city": "Multan",
+      "phone": "0305-5678901",
+      "cnic": "36302-5678901-5",
+      "isAvailable": true,
+      "lastDonated": "2024-01-30",
+      "medicalNotes": "Fit and healthy"
+    },
+    {
+      "id": "6",
+      "userId": "local_user_6",
+      "name": "Ayesha Siddiqui",
+      "bloodGroup": "A-",
+      "city": "Lahore",
+      "phone": "0306-6789012",
+      "cnic": "35101-6789012-6",
+      "isAvailable": true,
+      "lastDonated": "2024-02-28",
+      "medicalNotes": "No medical conditions"
+    },
+    {
+      "id": "7",
+      "userId": "local_user_7",
+      "name": "Bilal Sheikh",
+      "bloodGroup": "B-",
+      "city": "Peshawar",
+      "phone": "0307-7890123",
+      "cnic": "17301-7890123-7",
+      "isAvailable": false,
+      "lastDonated": "2024-03-15",
+      "medicalNotes": "On medication, temporarily unavailable"
+    },
+    {
+      "id": "8",
+      "userId": "local_user_8",
+      "name": "Zainab Hussain",
+      "bloodGroup": "AB-",
+      "city": "Karachi",
+      "phone": "0308-8901234",
+      "cnic": "42301-8901234-8",
+      "isAvailable": true,
+      "lastDonated": "2023-11-10",
+      "medicalNotes": "Healthy, regular donor"
+    },
+    {
+      "id": "9",
+      "userId": "local_user_9",
+      "name": "Imran Qureshi",
+      "bloodGroup": "O-",
+      "city": "Faisalabad",
+      "phone": "0309-9012345",
+      "cnic": "33101-9012345-9",
+      "isAvailable": true,
+      "lastDonated": "2024-01-05",
+      "medicalNotes": "Universal donor, always available"
+    },
+    {
+      "id": "10",
+      "userId": "local_user_10",
+      "name": "Mariam Tariq",
+      "bloodGroup": "A+",
+      "city": "Rawalpindi",
+      "phone": "0310-0123456",
+      "cnic": "37101-0123456-0",
+      "isAvailable": true,
+      "lastDonated": "2024-02-14",
+      "medicalNotes": "No issues"
+    }
+  ],
+  "requests": [
+    {
+      "id": "1",
+      "requestedBy": "local_user_1",
+      "patientName": "Ahmed Nawaz",
+      "bloodGroup": "AB-",
+      "city": "Karachi",
+      "hospital": "Aga Khan Hospital",
+      "contact": "0311-1111111",
+      "isUrgent": true,
+      "isFulfilled": false
+    },
+    {
+      "id": "2",
+      "requestedBy": "local_user_2",
+      "patientName": "Nadia Iqbal",
+      "bloodGroup": "O+",
+      "city": "Lahore",
+      "hospital": "Services Hospital",
+      "contact": "0322-2222222",
+      "isUrgent": false,
+      "isFulfilled": true
+    }
+  ],
+  "users": []
+}
